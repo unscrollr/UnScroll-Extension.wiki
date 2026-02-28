@@ -12,4 +12,5 @@ The internet was designed to be read in pages. Infinite scroll was invented to s
 Scrolling is addictive. It's a form of Dark Pattern exploitation - infinite scroll is worse, but not many people know that scrolling itself is the root of the problem. It works by mimicking the visual flow that usually motivates us to move around our environment. Engagement increases from between 15-50% when UI switches from pagination to scrolling . This function disproportionately impacts neurodivergent people and children. 
 
 <img width="614" height="596" alt="Screenshot 2026-02-26 at 15 09 45" src="https://github.com/user-attachments/assets/ca927c72-3c8c-48c3-b285-1e8675cdbe28" />
-<img width="1440" height="874" alt="Screenshot 2026-02-26 at 17 30 00" src="https://github.com/user-attachments/assets/37462794-00d1-41a5-b12b-7165e67d4393" />
+<img width="1240" height="792" alt="Screenshot 2026-02-27 at 11 02 54" src="https://github.com/user-attachments/assets/f4ac167b-d01d-4852-8cd8-2257a82fda3b" />
+
